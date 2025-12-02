@@ -1,0 +1,233 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: rgb(240, 236, 245);
+  min-height: 100vh;
+}
+
+.login-page {
+  width: 1200px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Container */
+.login-container {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  max-width: 1000px;
+  min-height: 650px;
+  overflow: hidden;
+}
+
+/* ---------- LEFT PANEL ---------- */
+.login-left {
+  background: #dc2626;
+  color: white;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.brand {
+  margin-bottom: 20px;
+}
+
+.logo {
+  background: white;
+  color: #dc2626;
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1rem;
+  width: fit-content;
+  margin-bottom: 15px;
+}
+
+.brand h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.visual {
+  width: 250px;
+  margin-top: 30px;
+  border-radius: 10px;
+  align-self: center;
+}
+
+/* ---------- RIGHT PANEL ---------- */
+.login-right {
+  padding: 50px;
+  display: flex;
+  align-items: center;
+  background: white;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 350px;
+  margin: 0 auto;
+}
+
+.error-text {
+  color: red;
+  font-size: 12px;
+  margin-top: 4px;
+  display: block;
+}
+
+.login-form h2 {
+  color: #1e3a8a;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: #f8fafc;
+  transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+  border-color: #1e3a8a;
+  background: white;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.1);
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+
+button:hover:not(:disabled) {
+  background: #b91c1c;
+  transform: translateY(-2px);
+}
+
+.links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.links a {
+  color: #1e3a8a;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+/* ============================================================
+   TABLET (600px – 1024px)
+   Keep the two-column layout, just scale down
+   ============================================================ */
+@media (min-width: 600px) and (max-width: 1024px) {
+  .login-container {
+    max-width: 800px;
+    min-height: 550px;
+  }
+
+  .login-left {
+    padding: 30px;
+  }
+
+  .visual {
+    width: 200px;
+    margin-top: 20px;
+  }
+
+  .login-right {
+    padding: 35px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  html, body {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .login-page {
+    padding: 0;
+    width: 350px;
+  }
+
+  .login-container {
+    margin-left: 20px;
+    grid-template-columns: 1fr;
+    width: 110%;
+    max-width: 340px;
+    border-radius: 10px;
+    min-height: auto;
+  }
+
+  .login-left {
+    padding: 25px 20px;
+    text-align: center;
+    justify-content: center;
+    min-height: 100px;
+  }
+
+  .visual {
+    display: none; 
+  }
+
+  .logo {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+  }
+
+  .brand h1 {
+    font-size: 1.3rem;
+    margin: 5px 0 0 0;
+  }
+
+  .login-right {
+    padding: 30px 20px;
+  }
+
+  .links {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
